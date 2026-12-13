@@ -5,8 +5,7 @@
 [![License](https://poser.pugx.org/kylekatarnls/multi-tester/license)](https://packagist.org/packages/kylekatarnls/multi-tester)
 [![GitHub Actions](https://img.shields.io/endpoint.svg?url=https%3A%2F%2Factions-badge.atrox.dev%2Fkylekatarnls%2Fmulti-tester%2Fbadge&label=Build&logo=none)](https://github.com/kylekatarnls/multi-tester/actions)
 [![StyleCI](https://styleci.io/repos/168829625/shield?style=flat)](https://styleci.io/repos/168829625)
-[![Test Coverage](https://codeclimate.com/github/kylekatarnls/multi-tester/badges/coverage.svg)](https://codecov.io/github/kylekatarnls/multi-tester?branch=master)
-[![Dependencies](https://tidelift.com/badges/github/kylekatarnls/multi-tester)](https://tidelift.com/subscription/pkg/packagist-pug-php-pug?utm_source=packagist-pug-php-pug&utm_medium=referral&utm_campaign=readme)
+[![Test Coverage](https://img.shields.io/codecov/c/github/kylekatarnls/multi-tester.svg)](https://codecov.io/github/kylekatarnls/multi-tester?branch=master)
 
 When you get multiple projects with strong dependencies between themselves or a project that many other depends on
 and make a change on one of them, you not only want this project's unit tests to pass, but all other to still pass
